@@ -1,1 +1,2 @@
 Internship Management System (IMS) is a web-based application that helps organizations manage the complete internship process digitally. It allows students to apply for internships, upload required documents, track application status, and receive updates, while administrators can manage internships, review applications, assign mentors, and monitor progress.
+The project follows DevOps practices using Git, GitHub, GitHub Actions, Docker, and AWS to automate building, testing, deployment, monitoring, and rollback, ensuring faster, secure, and reliable software delivery.
